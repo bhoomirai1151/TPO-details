@@ -1,0 +1,148 @@
+[
+  {
+    "college": "Indian Institute of Technology (IIT) Indore",
+    "url": "https://www.iiti.ac.in/page/contactus",
+    "status": "no_data",
+    "data": []
+  },
+  {
+    "college": "Shri Govindram Seksaria Institute of Technology and Science (SGSITS)",
+    "url": "https://www.sgsits.ac.in/placement/training-and-placement-cell",
+    "status": "success",
+    "data": [
+      {
+        "name": "Prof. Lalit Purohit",
+        "designation": "Dean, Academics, Research & Skill Development",
+        "mobile": null,
+        "email": null
+      },
+      {
+        "name": "Mr. R. K. Anchaliya",
+        "designation": "Training & Placement Officer",
+        "mobile": null,
+        "email": null
+      }
+    ]
+  },
+  {
+    "college": "Institute of Engineering & Technology, Devi Ahilya Vishwavidyalaya (IET-DAVV)",
+    "url": "https://in.linkedin.com/in/dr-shraddha-masih-83486b38",
+    "status": "no_data",
+    "data": null
+  },
+  {
+    "college": "Medi-Caps University",
+    "url": "https://www.medicaps.ac.in/placements",
+    "status": "success",
+    "data": [
+      {
+        "name": "Mr. Prasad Muley",
+        "designation": "Director Corporate Relations & Placement cell",
+        "mobile": "+91 9970271082, +91 7879018280",
+        "email": "prasad.muley@medicaps.ac.in"
+      },
+      {
+        "name": "Mr. Sachin Chalisgaokar",
+        "designation": "Manager Placement",
+        "mobile": "+91 8878735411, +91 9131529611",
+        "email": "sachin.chalisgaonkar@medicaps.ac.in"
+      },
+      {
+        "name": "Mr. Kuber Shukla",
+        "designation": "Manager Placement",
+        "mobile": "+91 9009020997",
+        "email": "kuber.shukla@medicaps.ac.in"
+      }
+    ]
+  },
+  {
+    "college": "Acropolis Institute of Technology and Research (AITR)",
+    "url": "https://aitr.ac.in/placement-cell/",
+    "status": "success",
+    "data": [
+      {
+        "name": "Atul Bharat",
+        "designation": "Group Director \u2013 CDC",
+        "mobile": "+91-731-4730022",
+        "email": "atul@acropolis.in"
+      },
+      {
+        "name": "Rajesh Tyagi",
+        "designation": "Group Head-TNP",
+        "mobile": "+91-731-4730025",
+        "email": "placement@acropolis.in"
+      },
+      {
+        "name": "Sarvesh Dubey",
+        "designation": "Manager- Placements",
+        "mobile": null,
+        "email": "campus@acropolis.in"
+      },
+      {
+        "name": "Ankit Shrivastava",
+        "designation": "Manager-Placements",
+        "mobile": "+91-731-4730026",
+        "email": "ankit.s@acropolis.in"
+      },
+      {
+        "name": "Kanishka Chhabra",
+        "designation": "Officer- Corporate Relations",
+        "mobile": null,
+        "email": "kanishka.c@acropolis.in"
+      },
+      {
+        "name": "Prabha Tiwari",
+        "designation": "Grp Head \u2014 Industry Interface",
+        "mobile": "+91-731-4730076",
+        "email": "prabhatiwari@acropolis.in"
+      },
+      {
+        "name": "Dr. Deepti Verma",
+        "designation": "Manager-CDC",
+        "mobile": "+91-731-4730076",
+        "email": "cdcaimsr@acropolis.in"
+      },
+      {
+        "name": "Sana Burhani",
+        "designation": "Executive-CDC",
+        "mobile": "+91-731-47300121",
+        "email": "sana.b@acropolis.in"
+      },
+      {
+        "name": "Mr. Honey Meena",
+        "designation": "Officer MIS- CDC",
+        "mobile": "+91-731-4730024",
+        "email": "honey.meena@acropolis.in"
+      }
+    ]
+  },
+  {
+    "college": "Oriental University",
+    "url": "https://oriental.ac.in/training-placement",
+    "status": "no_data",
+    "data": null
+  },
+  {
+    "college": "IPS Academy, Institute of Engineering & Science",
+    "url": "https://www.instagram.com/p/DCV3HcGM5ID/",
+    "status": "no_data",
+    "data": null
+  },
+  {
+    "college": "Prestige Institute of Engineering Management & Research (PIEMR)",
+    "url": "https://www.linkedin.com/posts/danishnaseem09_campusrecruitment-mnitjaipur-hiring-activity-7267418376317083654-vwhm",
+    "status": "no_data",
+    "data": []
+  },
+  {
+    "college": "Shri Vaishnav Vidyapeeth Vishwavidyalaya (SVVV)",
+    "url": "https://www.svvv.edu.in/Placements.html",
+    "status": "no_data",
+    "data": null
+  },
+  {
+    "college": "Symbiosis University of Applied Sciences (SUAS)",
+    "status": "no_url",
+    "data": null
+  }
+]
